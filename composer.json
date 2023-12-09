@@ -1,0 +1,22 @@
+{
+    "name": "nvq/handler-exception-notification",
+    "description": "Handler exception notification",
+    "version": "1.0",
+    "license": "MIT",
+    "require": {
+    },
+    "autoload": {
+        "psr-4": {
+            "QuocNguyen\\HandlerExceptionNotification\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "QuocNguyen\\HandlerExceptionNotification\\Providers\\HandlerExceptionNotificationServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
