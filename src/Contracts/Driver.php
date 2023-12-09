@@ -6,7 +6,7 @@ use Illuminate\Http\Client\Response;
 
 interface Driver
 {
-    public function sendMessage(string $message, string $chatId): bool;
+    public function sendMessage(string $message, string $chatId, array $data): bool;
 
     public function getChatIds(): array;
 

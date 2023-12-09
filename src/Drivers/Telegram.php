@@ -20,11 +20,12 @@ class Telegram implements Driver
         return $this;
     }
 
-    public function sendMessage(string $message, string $chatId): bool
+    public function sendMessage(string $message, string $chatId, array $data = []): bool
     {
         $response = $this->request('POST', 'sendMessage', [
             'chat_id' => $chatId,
             'text' => $message,
+            ...$data,
         ]);
 
         return $response->ok();

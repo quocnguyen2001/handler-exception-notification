@@ -16,6 +16,8 @@ class HandlerExceptionNotificationServiceProvider extends ServiceProvider
         $this->app->register(EventServiceProvider::class);
         $this->app->singleton(ExceptionHandler::class, HandlerPackage::class);
         $this->app->singleton(Notification::class, NotificationDefault::class);
+
+        $this->loadViewsFrom(__DIR__ . '/../../resources/views', 'handler-exception-notification');
     }
 
     public function boot(): void
